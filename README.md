@@ -4,3 +4,6 @@ Versão 1 do código para geração de linhas de campo magnético de espiras reg
  publicado na Revista Brasileira de Ensino de Física (RBEF)
 
  DOI: 
+
+[![DOI](https://zenodo.org/badge/1117515718.svg)](https://doi.org/10.5281/zenodo.18545988)
+
